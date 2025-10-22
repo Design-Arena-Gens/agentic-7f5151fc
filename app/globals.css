@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --fg: 17 24 39;
+}
+
+html, body, #__next { height: 100%; }
+
+body {
+  color: rgb(var(--fg));
+  background: linear-gradient(180deg, rgba(240,249,255,1) 0%, rgba(255,255,255,1) 60%);
+}
+
+.container-responsive {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* Utility-like component classes implemented in plain CSS for reliability */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  background-color: #2563eb; /* blue-600 */
+  color: #ffffff;
+  padding: 0.625rem 1rem;
+  font-weight: 500;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  transition: background-color 150ms ease-in-out;
+}
+.btn-primary:hover { background-color: #1d4ed8; }
+.btn-primary:active { background-color: #1e40af; }
+
+.card {
+  border-radius: 0.75rem;
+  border: 1px solid #e5e7eb; /* slate-200 */
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  border: 1px solid #e5e7eb;
+  padding: 0.125rem 0.625rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 500;
+}
+
+.badge-green { border-color: #a7f3d0; color: #065f46; background: #ecfdf5; }
+.badge-amber { border-color: #fde68a; color: #92400e; background: #fffbeb; }
+.badge-rose { border-color: #fecaca; color: #9f1239; background: #fff1f2; }
